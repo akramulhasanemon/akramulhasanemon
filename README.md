@@ -46,6 +46,7 @@ motto: "Simplicity and precision build enduring software."
 | Project | Description | Tech Stack | Status |
 | :--- | :--- | :--- | :---: |
 | 🎓 **[EduTrack](https://github.com/akramulhasanemon/edutrack)** | Academic trajectory forecasting & student intelligence workspace with offline ML advisor and high-DPI bioluminescent glass UI. | `Python` `PyWebView` `SQLite` `Scikit-Learn` | 🟢 Active |
+| 🏥 **[ShasthoPulse (MediCare Hub)](https://github.com/akramulhasanemon/medicare-hub)** | Smart digital healthcare & hospital management portal with Patient, Doctor, Lab, Accounts, and Admin workflows. | `React` `Tailwind CSS` `PHP` `MySQL` | 🟢 Active |
 | 👥 **[CRConnect-App](https://github.com/akramulhasanemon/CRConnect-App)** | Centralized batch coordination and classroom representative management portal. | `Web Technologies` `UI/UX` | 🟢 Active |
 | 📌 **[GitHub Issues Tracker](https://github.com/akramulhasanemon/github-issues-tracker)** | Dynamic issue tracking and productivity dashboard. | `JavaScript` `REST API` | 🟢 Active |
 
